@@ -15,9 +15,9 @@
     "preview": "NEXT_PUBLIC_STATIC_PREVIEW=1 next build"
   },
   "dependencies": {
-    "next": "15.5.29",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
+    "next": "15.5.31",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "three": "^0.160.0"
   },
   "devDependencies": {
@@ -27,7 +27,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.160.0",
     "eslint": "^9",
-    "eslint-config-next": "15.5.29",
+    "eslint-config-next": "15.5.31",
     "typescript": "^5"
   },
   "overrides": {
